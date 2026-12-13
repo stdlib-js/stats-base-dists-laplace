@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-13)
 
 <section class="commits">
 
@@ -12,6 +12,19 @@
 
 <details>
 
+-   [`5d547bb`](https://github.com/stdlib-js/stdlib/commit/5d547bbc471728852704eb305f04054996afd105) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/logpdf` [(#16579)](https://github.com/stdlib-js/stdlib/pull/16579) _(by Subham Mahapatra)_
+-   [`79e480d`](https://github.com/stdlib-js/stdlib/commit/79e480d5b5631cbeef10e0c25bd91b3c7327b918) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/cdf` [(#16578)](https://github.com/stdlib-js/stdlib/pull/16578) _(by Subham Mahapatra)_
+-   [`682c7e5`](https://github.com/stdlib-js/stdlib/commit/682c7e528c644bfc91448f452ad0e73f70173308) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/pdf` [(#16581)](https://github.com/stdlib-js/stdlib/pull/16581) _(by Subham Mahapatra)_
+-   [`3cac5ee`](https://github.com/stdlib-js/stdlib/commit/3cac5eea45980dce837240aee04b57a5e1abcc48) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/mgf` [(#16580)](https://github.com/stdlib-js/stdlib/pull/16580) _(by Subham Mahapatra)_
+-   [`28286c3`](https://github.com/stdlib-js/stdlib/commit/28286c39ab607a8e823383cb732d4c72fd55e398) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/kurtosis` [(#16566)](https://github.com/stdlib-js/stdlib/pull/16566) _(by Subham Mahapatra)_
+-   [`7ea6bb1`](https://github.com/stdlib-js/stdlib/commit/7ea6bb1e255c96b10a8dda1e751337307c049896) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/skewness` [(#16567)](https://github.com/stdlib-js/stdlib/pull/16567) _(by Subham Mahapatra)_
+-   [`648ec0f`](https://github.com/stdlib-js/stdlib/commit/648ec0ffd38c2dd003f58355f328f9a189cf6646) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/stdev` [(#16558)](https://github.com/stdlib-js/stdlib/pull/16558) _(by Subham Mahapatra)_
+-   [`cac09de`](https://github.com/stdlib-js/stdlib/commit/cac09de38bff03d6f7249b1effda889bbcb172a8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/variance` [(#16559)](https://github.com/stdlib-js/stdlib/pull/16559) _(by Subham Mahapatra)_
+-   [`0ed7f0b`](https://github.com/stdlib-js/stdlib/commit/0ed7f0b340be8f892ea8b50cfc1fa4ede1349eab) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/entropy` [(#16560)](https://github.com/stdlib-js/stdlib/pull/16560) _(by Subham Mahapatra)_
+-   [`dd9b3f6`](https://github.com/stdlib-js/stdlib/commit/dd9b3f64b40ad91eea64a291f4f9e35b0b7e581b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/mode` [(#16537)](https://github.com/stdlib-js/stdlib/pull/16537) _(by Subham Mahapatra)_
+-   [`9d1cf8d`](https://github.com/stdlib-js/stdlib/commit/9d1cf8d95d333b65408892a225ead7682c37f8af) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/median` [(#16536)](https://github.com/stdlib-js/stdlib/pull/16536) _(by Subham Mahapatra)_
+-   [`cebfeb1`](https://github.com/stdlib-js/stdlib/commit/cebfeb198fc6f0899f56769f2a94aad3b4d04115) - **refactor:** use `constants/float64/nan` in `stats/base/dists/laplace/mean` [(#16535)](https://github.com/stdlib-js/stdlib/pull/16535) _(by Subham Mahapatra)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`e19d242`](https://github.com/stdlib-js/stdlib/commit/e19d2427513055388fccc2680607d2aa042c59bd) - **test:** migrate `stats/base/dists/laplace/quantile` to ULP-based assertions [(#15083)](https://github.com/stdlib-js/stdlib/pull/15083) _(by Aryan kumar)_
 -   [`e2f9601`](https://github.com/stdlib-js/stdlib/commit/e2f9601a0e87d3b23679ff002e56ae92ae2eda55) - **test:** migrate `stats/base/dists/laplace/skewness` to ULP-based assertions [(#15049)](https://github.com/stdlib-js/stdlib/pull/15049) _(by Aryan kumar, Athan Reines)_
 -   [`3fec0be`](https://github.com/stdlib-js/stdlib/commit/3fec0be3388e3789a5cb358ad575aec78b38c189) - **test:** migrate `stats/base/dists/laplace/variance` to ULP-based assertions [(#15019)](https://github.com/stdlib-js/stdlib/pull/15019) _(by Aryan kumar, Athan Reines)_
@@ -49,11 +62,12 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
 -   Philipp Burckhardt
+-   Subham Mahapatra
 -   Vishal Gaikwad
 
 </section>
